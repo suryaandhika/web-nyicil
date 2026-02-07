@@ -171,7 +171,7 @@ body {
 }
 
 .PW {
-  margin-top: 10px;
+  margin-top: -5px;
 }
 .UP input {
   width: 230px;
@@ -215,4 +215,17 @@ body {
 .button button:hover {
   background-color: white;
   color: black;
+}
+
+#input,
+#passwoard {
+  font-size: 12px;
+  margin-left: -120px;
+  color: rgb(100, 100, 100);
+}
+#passwoard {
+  margin-top: 14px;
+}
+#input {
+  margin-bottom: -5px;
 }
